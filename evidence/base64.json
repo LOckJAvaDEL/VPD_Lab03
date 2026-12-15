@@ -1,0 +1,51 @@
+{
+  "text": "大学",
+  "utf8_hex": "e5 a4 a7 e5 ad a6",
+  "original_bytes": 6,
+  "encoded_bytes": 8,
+  "base64": "5aSn5a2m",
+  "restored_text": "大学",
+  "padding": [
+    {
+      "bytes": 0,
+      "base64": "",
+      "length": 0,
+      "padding": 0
+    },
+    {
+      "bytes": 1,
+      "base64": "QQ==",
+      "length": 4,
+      "padding": 2
+    },
+    {
+      "bytes": 2,
+      "base64": "QUI=",
+      "length": 4,
+      "padding": 1
+    },
+    {
+      "bytes": 3,
+      "base64": "QUJD",
+      "length": 4,
+      "padding": 0
+    },
+    {
+      "bytes": 4,
+      "base64": "QUJDRA==",
+      "length": 8,
+      "padding": 2
+    },
+    {
+      "bytes": 5,
+      "base64": "QUJDREU=",
+      "length": 8,
+      "padding": 1
+    }
+  ],
+  "urlsafe": {
+    "raw_hex": "fb ff ef 01 02",
+    "normal": "+//vAQI=",
+    "urlsafe": "-__vAQI="
+  }
+}

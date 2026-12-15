@@ -1,0 +1,910 @@
+{
+  "person": "Daniil Korzhov Kirillovich",
+  "seed": 10,
+  "random_digits": 100000,
+  "control": "68971101051051083275111114122104111118327510511410510810811111810599104",
+  "control_length": 71,
+  "marker_count": 3,
+  "marker_positions": [
+    0,
+    50071,
+    100142
+  ],
+  "original_bytes": 100213,
+  "final_bytes": 56535,
+  "removed_bytes": 43678,
+  "sum_original_pattern_counts": 43780,
+  "actual_removed_matches": 39850,
+  "passes": [
+    {
+      "number": 1,
+      "length": 56545,
+      "removed_matches": 39848,
+      "counts": [
+        {
+          "value": "18446744073709551616",
+          "count": 0
+        },
+        {
+          "value": "9223372036854775808",
+          "count": 0
+        },
+        {
+          "value": "4611686018427387904",
+          "count": 0
+        },
+        {
+          "value": "2305843009213693952",
+          "count": 0
+        },
+        {
+          "value": "1152921504606846976",
+          "count": 0
+        },
+        {
+          "value": "576460752303423488",
+          "count": 0
+        },
+        {
+          "value": "288230376151711744",
+          "count": 0
+        },
+        {
+          "value": "144115188075855872",
+          "count": 0
+        },
+        {
+          "value": "72057594037927936",
+          "count": 0
+        },
+        {
+          "value": "36028797018963968",
+          "count": 0
+        },
+        {
+          "value": "18014398509481984",
+          "count": 0
+        },
+        {
+          "value": "9007199254740992",
+          "count": 0
+        },
+        {
+          "value": "4503599627370496",
+          "count": 0
+        },
+        {
+          "value": "2251799813685248",
+          "count": 0
+        },
+        {
+          "value": "1125899906842624",
+          "count": 0
+        },
+        {
+          "value": "562949953421312",
+          "count": 0
+        },
+        {
+          "value": "281474976710656",
+          "count": 0
+        },
+        {
+          "value": "140737488355328",
+          "count": 0
+        },
+        {
+          "value": "70368744177664",
+          "count": 0
+        },
+        {
+          "value": "35184372088832",
+          "count": 0
+        },
+        {
+          "value": "17592186044416",
+          "count": 0
+        },
+        {
+          "value": "8796093022208",
+          "count": 0
+        },
+        {
+          "value": "4398046511104",
+          "count": 0
+        },
+        {
+          "value": "2199023255552",
+          "count": 0
+        },
+        {
+          "value": "1099511627776",
+          "count": 0
+        },
+        {
+          "value": "549755813888",
+          "count": 0
+        },
+        {
+          "value": "274877906944",
+          "count": 0
+        },
+        {
+          "value": "137438953472",
+          "count": 0
+        },
+        {
+          "value": "68719476736",
+          "count": 0
+        },
+        {
+          "value": "34359738368",
+          "count": 0
+        },
+        {
+          "value": "17179869184",
+          "count": 0
+        },
+        {
+          "value": "8589934592",
+          "count": 0
+        },
+        {
+          "value": "4294967296",
+          "count": 0
+        },
+        {
+          "value": "2147483648",
+          "count": 0
+        },
+        {
+          "value": "1073741824",
+          "count": 0
+        },
+        {
+          "value": "536870912",
+          "count": 0
+        },
+        {
+          "value": "268435456",
+          "count": 0
+        },
+        {
+          "value": "134217728",
+          "count": 0
+        },
+        {
+          "value": "67108864",
+          "count": 0
+        },
+        {
+          "value": "33554432",
+          "count": 0
+        },
+        {
+          "value": "16777216",
+          "count": 0
+        },
+        {
+          "value": "8388608",
+          "count": 0
+        },
+        {
+          "value": "4194304",
+          "count": 0
+        },
+        {
+          "value": "2097152",
+          "count": 0
+        },
+        {
+          "value": "1048576",
+          "count": 0
+        },
+        {
+          "value": "524288",
+          "count": 0
+        },
+        {
+          "value": "262144",
+          "count": 0
+        },
+        {
+          "value": "131072",
+          "count": 0
+        },
+        {
+          "value": "65536",
+          "count": 0
+        },
+        {
+          "value": "32768",
+          "count": 1
+        },
+        {
+          "value": "16384",
+          "count": 1
+        },
+        {
+          "value": "8192",
+          "count": 9
+        },
+        {
+          "value": "4096",
+          "count": 5
+        },
+        {
+          "value": "2048",
+          "count": 20
+        },
+        {
+          "value": "1024",
+          "count": 10
+        },
+        {
+          "value": "512",
+          "count": 115
+        },
+        {
+          "value": "256",
+          "count": 103
+        },
+        {
+          "value": "128",
+          "count": 110
+        },
+        {
+          "value": "64",
+          "count": 1047
+        },
+        {
+          "value": "32",
+          "count": 1058
+        },
+        {
+          "value": "16",
+          "count": 919
+        },
+        {
+          "value": "8",
+          "count": 9712
+        },
+        {
+          "value": "4",
+          "count": 8966
+        },
+        {
+          "value": "2",
+          "count": 8797
+        },
+        {
+          "value": "1",
+          "count": 8975
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "length": 56535,
+      "removed_matches": 2,
+      "counts": [
+        {
+          "value": "18446744073709551616",
+          "count": 0
+        },
+        {
+          "value": "9223372036854775808",
+          "count": 0
+        },
+        {
+          "value": "4611686018427387904",
+          "count": 0
+        },
+        {
+          "value": "2305843009213693952",
+          "count": 0
+        },
+        {
+          "value": "1152921504606846976",
+          "count": 0
+        },
+        {
+          "value": "576460752303423488",
+          "count": 0
+        },
+        {
+          "value": "288230376151711744",
+          "count": 0
+        },
+        {
+          "value": "144115188075855872",
+          "count": 0
+        },
+        {
+          "value": "72057594037927936",
+          "count": 0
+        },
+        {
+          "value": "36028797018963968",
+          "count": 0
+        },
+        {
+          "value": "18014398509481984",
+          "count": 0
+        },
+        {
+          "value": "9007199254740992",
+          "count": 0
+        },
+        {
+          "value": "4503599627370496",
+          "count": 0
+        },
+        {
+          "value": "2251799813685248",
+          "count": 0
+        },
+        {
+          "value": "1125899906842624",
+          "count": 0
+        },
+        {
+          "value": "562949953421312",
+          "count": 0
+        },
+        {
+          "value": "281474976710656",
+          "count": 0
+        },
+        {
+          "value": "140737488355328",
+          "count": 0
+        },
+        {
+          "value": "70368744177664",
+          "count": 0
+        },
+        {
+          "value": "35184372088832",
+          "count": 0
+        },
+        {
+          "value": "17592186044416",
+          "count": 0
+        },
+        {
+          "value": "8796093022208",
+          "count": 0
+        },
+        {
+          "value": "4398046511104",
+          "count": 0
+        },
+        {
+          "value": "2199023255552",
+          "count": 0
+        },
+        {
+          "value": "1099511627776",
+          "count": 0
+        },
+        {
+          "value": "549755813888",
+          "count": 0
+        },
+        {
+          "value": "274877906944",
+          "count": 0
+        },
+        {
+          "value": "137438953472",
+          "count": 0
+        },
+        {
+          "value": "68719476736",
+          "count": 0
+        },
+        {
+          "value": "34359738368",
+          "count": 0
+        },
+        {
+          "value": "17179869184",
+          "count": 0
+        },
+        {
+          "value": "8589934592",
+          "count": 0
+        },
+        {
+          "value": "4294967296",
+          "count": 0
+        },
+        {
+          "value": "2147483648",
+          "count": 0
+        },
+        {
+          "value": "1073741824",
+          "count": 0
+        },
+        {
+          "value": "536870912",
+          "count": 0
+        },
+        {
+          "value": "268435456",
+          "count": 0
+        },
+        {
+          "value": "134217728",
+          "count": 0
+        },
+        {
+          "value": "67108864",
+          "count": 0
+        },
+        {
+          "value": "33554432",
+          "count": 0
+        },
+        {
+          "value": "16777216",
+          "count": 0
+        },
+        {
+          "value": "8388608",
+          "count": 0
+        },
+        {
+          "value": "4194304",
+          "count": 0
+        },
+        {
+          "value": "2097152",
+          "count": 0
+        },
+        {
+          "value": "1048576",
+          "count": 0
+        },
+        {
+          "value": "524288",
+          "count": 0
+        },
+        {
+          "value": "262144",
+          "count": 0
+        },
+        {
+          "value": "131072",
+          "count": 0
+        },
+        {
+          "value": "65536",
+          "count": 2
+        },
+        {
+          "value": "32768",
+          "count": 0
+        },
+        {
+          "value": "16384",
+          "count": 0
+        },
+        {
+          "value": "8192",
+          "count": 0
+        },
+        {
+          "value": "4096",
+          "count": 0
+        },
+        {
+          "value": "2048",
+          "count": 0
+        },
+        {
+          "value": "1024",
+          "count": 0
+        },
+        {
+          "value": "512",
+          "count": 0
+        },
+        {
+          "value": "256",
+          "count": 0
+        },
+        {
+          "value": "128",
+          "count": 0
+        },
+        {
+          "value": "64",
+          "count": 0
+        },
+        {
+          "value": "32",
+          "count": 0
+        },
+        {
+          "value": "16",
+          "count": 0
+        },
+        {
+          "value": "8",
+          "count": 0
+        },
+        {
+          "value": "4",
+          "count": 0
+        },
+        {
+          "value": "2",
+          "count": 0
+        },
+        {
+          "value": "1",
+          "count": 0
+        }
+      ]
+    }
+  ],
+  "powers": [
+    {
+      "exponent": 0,
+      "value": "1",
+      "count": 10139
+    },
+    {
+      "exponent": 1,
+      "value": "2",
+      "count": 10223
+    },
+    {
+      "exponent": 2,
+      "value": "4",
+      "count": 10049
+    },
+    {
+      "exponent": 3,
+      "value": "8",
+      "count": 9853
+    },
+    {
+      "exponent": 4,
+      "value": "16",
+      "count": 1023
+    },
+    {
+      "exponent": 5,
+      "value": "32",
+      "count": 1055
+    },
+    {
+      "exponent": 6,
+      "value": "64",
+      "count": 1051
+    },
+    {
+      "exponent": 7,
+      "value": "128",
+      "count": 122
+    },
+    {
+      "exponent": 8,
+      "value": "256",
+      "count": 104
+    },
+    {
+      "exponent": 9,
+      "value": "512",
+      "count": 115
+    },
+    {
+      "exponent": 10,
+      "value": "1024",
+      "count": 10
+    },
+    {
+      "exponent": 11,
+      "value": "2048",
+      "count": 20
+    },
+    {
+      "exponent": 12,
+      "value": "4096",
+      "count": 5
+    },
+    {
+      "exponent": 13,
+      "value": "8192",
+      "count": 9
+    },
+    {
+      "exponent": 14,
+      "value": "16384",
+      "count": 1
+    },
+    {
+      "exponent": 15,
+      "value": "32768",
+      "count": 1
+    },
+    {
+      "exponent": 16,
+      "value": "65536",
+      "count": 0
+    },
+    {
+      "exponent": 17,
+      "value": "131072",
+      "count": 0
+    },
+    {
+      "exponent": 18,
+      "value": "262144",
+      "count": 0
+    },
+    {
+      "exponent": 19,
+      "value": "524288",
+      "count": 0
+    },
+    {
+      "exponent": 20,
+      "value": "1048576",
+      "count": 0
+    },
+    {
+      "exponent": 21,
+      "value": "2097152",
+      "count": 0
+    },
+    {
+      "exponent": 22,
+      "value": "4194304",
+      "count": 0
+    },
+    {
+      "exponent": 23,
+      "value": "8388608",
+      "count": 0
+    },
+    {
+      "exponent": 24,
+      "value": "16777216",
+      "count": 0
+    },
+    {
+      "exponent": 25,
+      "value": "33554432",
+      "count": 0
+    },
+    {
+      "exponent": 26,
+      "value": "67108864",
+      "count": 0
+    },
+    {
+      "exponent": 27,
+      "value": "134217728",
+      "count": 0
+    },
+    {
+      "exponent": 28,
+      "value": "268435456",
+      "count": 0
+    },
+    {
+      "exponent": 29,
+      "value": "536870912",
+      "count": 0
+    },
+    {
+      "exponent": 30,
+      "value": "1073741824",
+      "count": 0
+    },
+    {
+      "exponent": 31,
+      "value": "2147483648",
+      "count": 0
+    },
+    {
+      "exponent": 32,
+      "value": "4294967296",
+      "count": 0
+    },
+    {
+      "exponent": 33,
+      "value": "8589934592",
+      "count": 0
+    },
+    {
+      "exponent": 34,
+      "value": "17179869184",
+      "count": 0
+    },
+    {
+      "exponent": 35,
+      "value": "34359738368",
+      "count": 0
+    },
+    {
+      "exponent": 36,
+      "value": "68719476736",
+      "count": 0
+    },
+    {
+      "exponent": 37,
+      "value": "137438953472",
+      "count": 0
+    },
+    {
+      "exponent": 38,
+      "value": "274877906944",
+      "count": 0
+    },
+    {
+      "exponent": 39,
+      "value": "549755813888",
+      "count": 0
+    },
+    {
+      "exponent": 40,
+      "value": "1099511627776",
+      "count": 0
+    },
+    {
+      "exponent": 41,
+      "value": "2199023255552",
+      "count": 0
+    },
+    {
+      "exponent": 42,
+      "value": "4398046511104",
+      "count": 0
+    },
+    {
+      "exponent": 43,
+      "value": "8796093022208",
+      "count": 0
+    },
+    {
+      "exponent": 44,
+      "value": "17592186044416",
+      "count": 0
+    },
+    {
+      "exponent": 45,
+      "value": "35184372088832",
+      "count": 0
+    },
+    {
+      "exponent": 46,
+      "value": "70368744177664",
+      "count": 0
+    },
+    {
+      "exponent": 47,
+      "value": "140737488355328",
+      "count": 0
+    },
+    {
+      "exponent": 48,
+      "value": "281474976710656",
+      "count": 0
+    },
+    {
+      "exponent": 49,
+      "value": "562949953421312",
+      "count": 0
+    },
+    {
+      "exponent": 50,
+      "value": "1125899906842624",
+      "count": 0
+    },
+    {
+      "exponent": 51,
+      "value": "2251799813685248",
+      "count": 0
+    },
+    {
+      "exponent": 52,
+      "value": "4503599627370496",
+      "count": 0
+    },
+    {
+      "exponent": 53,
+      "value": "9007199254740992",
+      "count": 0
+    },
+    {
+      "exponent": 54,
+      "value": "18014398509481984",
+      "count": 0
+    },
+    {
+      "exponent": 55,
+      "value": "36028797018963968",
+      "count": 0
+    },
+    {
+      "exponent": 56,
+      "value": "72057594037927936",
+      "count": 0
+    },
+    {
+      "exponent": 57,
+      "value": "144115188075855872",
+      "count": 0
+    },
+    {
+      "exponent": 58,
+      "value": "288230376151711744",
+      "count": 0
+    },
+    {
+      "exponent": 59,
+      "value": "576460752303423488",
+      "count": 0
+    },
+    {
+      "exponent": 60,
+      "value": "1152921504606846976",
+      "count": 0
+    },
+    {
+      "exponent": 61,
+      "value": "2305843009213693952",
+      "count": 0
+    },
+    {
+      "exponent": 62,
+      "value": "4611686018427387904",
+      "count": 0
+    },
+    {
+      "exponent": 63,
+      "value": "9223372036854775808",
+      "count": 0
+    },
+    {
+      "exponent": 64,
+      "value": "18446744073709551616",
+      "count": 0
+    }
+  ],
+  "order_example": {
+    "ascending": "0",
+    "descending": ""
+  },
+  "overlap_example": {
+    "text": "111",
+    "pattern": "11",
+    "normal": 1,
+    "overlapping": 2
+  },
+  "random_overlap": {
+    "pattern": "11",
+    "normal": 918,
+    "overlapping": 1029
+  },
+  "regex_examples": {
+    "greedy": [
+      "<b>A</b><i>B</i>"
+    ],
+    "lazy": [
+      "<b>",
+      "</b>",
+      "<i>",
+      "</i>"
+    ],
+    "escaped": [
+      "a+b"
+    ]
+  }
+}

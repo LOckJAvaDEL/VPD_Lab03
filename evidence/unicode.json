@@ -1,0 +1,22 @@
+{
+  "groups": [
+    {
+      "text": "М3О-304БВ-26",
+      "codes": [
+        "U+041C",
+        "U+0033",
+        "U+041E"
+      ]
+    },
+    {
+      "text": "M3O-304БВ-26",
+      "codes": [
+        "U+004D",
+        "U+0033",
+        "U+004F"
+      ]
+    }
+  ],
+  "equal": false,
+  "python_identifiers": true
+}

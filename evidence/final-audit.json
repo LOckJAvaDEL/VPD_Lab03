@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-15",
+  "mandatory_passed": 19,
+  "mandatory_total": 19,
+  "c_programs_built_with_werror": 7,
+  "node_validation_checks": 49,
+  "browser_checks": 12,
+  "browser_passed": true,
+  "pdf_pages": 15,
+  "generated_bytes": 100213,
+  "final_bytes": 56535,
+  "control_occurrences": 3,
+  "source_sha256": "5bc187f8ee045691ccaabff9b738202a992f358b1933ea8287efd37619de7353",
+  "final_sha256": "378abb0485a424da881a833955e8d3a530e0b841cc9bf698fbf8d378e3a731b3",
+  "pdf_render_review": "All 15 pages inspected; final changes on pages 11 and 13 rechecked",
+  "default_make_command_verified": true
+}

@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "browser": "158.0.8127.108",
+  "checks": [
+    "Six fields and empty form errors",
+    "Valid example accepted without navigation",
+    "Latin homoglyph group rejected",
+    "Impossible calendar date rejected although regex matches",
+    "Invalid phone and e-mail marked individually",
+    "Parser rejects port 70000",
+    "IPv6 accepted by URL and reported as outside teaching regex",
+    "Input resembling HTML remains inert",
+    "Percent-encoding roundtrip shown",
+    "Mobile width has no horizontal overflow",
+    "Literal, decimal and hex HTML all display U+0451",
+    "No JavaScript errors or remote requests"
+  ],
+  "errors": [],
+  "externalRequests": []
+}

@@ -1,0 +1,6 @@
+Hello
+Hello
+Hello
+Hello
+char=5 short=10 int=20 unsigned_long_long=40
+Five elements, no NUL terminator: even a is not a C string here.

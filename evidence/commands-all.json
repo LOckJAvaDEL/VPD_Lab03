@@ -1,0 +1,221 @@
+[
+  {
+    "name": "build-ascii",
+    "command": [
+      "C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin\\gcc.EXE",
+      "-std=c17",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Werror",
+      "-finput-charset=UTF-8",
+      "-fexec-charset=UTF-8",
+      "strings/ascii.c",
+      "-o",
+      "C:\\Users\\Daniil\\Documents\\Codex\\2026-11-05\\10-10\\outputs\\VPD_Lab03\\.build\\ascii.exe"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "build-utf8",
+    "command": [
+      "C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin\\gcc.EXE",
+      "-std=c17",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Werror",
+      "-finput-charset=UTF-8",
+      "-fexec-charset=UTF-8",
+      "strings/utf8.c",
+      "-o",
+      "C:\\Users\\Daniil\\Documents\\Codex\\2026-11-05\\10-10\\outputs\\VPD_Lab03\\.build\\utf8.exe"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "build-arrays",
+    "command": [
+      "C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin\\gcc.EXE",
+      "-std=c17",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Werror",
+      "-finput-charset=UTF-8",
+      "-fexec-charset=UTF-8",
+      "strings/arrays.c",
+      "-o",
+      "C:\\Users\\Daniil\\Documents\\Codex\\2026-11-05\\10-10\\outputs\\VPD_Lab03\\.build\\arrays.exe"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "build-wide",
+    "command": [
+      "C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin\\gcc.EXE",
+      "-std=c17",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Werror",
+      "-finput-charset=UTF-8",
+      "-fexec-charset=UTF-8",
+      "strings/wide.c",
+      "-o",
+      "C:\\Users\\Daniil\\Documents\\Codex\\2026-11-05\\10-10\\outputs\\VPD_Lab03\\.build\\wide.exe"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "build-types",
+    "command": [
+      "C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin\\gcc.EXE",
+      "-std=c17",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Werror",
+      "-finput-charset=UTF-8",
+      "-fexec-charset=UTF-8",
+      "strings/types.c",
+      "-o",
+      "C:\\Users\\Daniil\\Documents\\Codex\\2026-11-05\\10-10\\outputs\\VPD_Lab03\\.build\\types.exe"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "build-unicode_identifiers",
+    "command": [
+      "C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin\\gcc.EXE",
+      "-std=c17",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Werror",
+      "-finput-charset=UTF-8",
+      "-fexec-charset=UTF-8",
+      "strings/unicode_identifiers.c",
+      "-o",
+      "C:\\Users\\Daniil\\Documents\\Codex\\2026-11-05\\10-10\\outputs\\VPD_Lab03\\.build\\unicode_identifiers.exe"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "build-generator",
+    "command": [
+      "C:/Users/Daniil/Documents/Codex/2026-11-05/10-10/work/tools/gcc/mingw64/bin\\gcc.EXE",
+      "-std=c17",
+      "-Wall",
+      "-Wextra",
+      "-Wpedantic",
+      "-Werror",
+      "-finput-charset=UTF-8",
+      "-fexec-charset=UTF-8",
+      "regex/generator.c",
+      "-o",
+      "C:\\Users\\Daniil\\Documents\\Codex\\2026-11-05\\10-10\\outputs\\VPD_Lab03\\.build\\generator.exe"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "ascii",
+    "command": [
+      "C:\\Users\\Daniil\\Documents\\Codex\\2026-11-05\\10-10\\outputs\\VPD_Lab03\\.build\\ascii.exe"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "utf8",
+    "command": [
+      "C:\\Users\\Daniil\\Documents\\Codex\\2026-11-05\\10-10\\outputs\\VPD_Lab03\\.build\\utf8.exe"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "arrays",
+    "command": [
+      "C:\\Users\\Daniil\\Documents\\Codex\\2026-11-05\\10-10\\outputs\\VPD_Lab03\\.build\\arrays.exe"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "wide",
+    "command": [
+      "C:\\Users\\Daniil\\Documents\\Codex\\2026-11-05\\10-10\\outputs\\VPD_Lab03\\.build\\wide.exe"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "types",
+    "command": [
+      "C:\\Users\\Daniil\\Documents\\Codex\\2026-11-05\\10-10\\outputs\\VPD_Lab03\\.build\\types.exe"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "unicode_identifiers",
+    "command": [
+      "C:\\Users\\Daniil\\Documents\\Codex\\2026-11-05\\10-10\\outputs\\VPD_Lab03\\.build\\unicode_identifiers.exe"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "encoding",
+    "command": [
+      "C:\\Users\\Daniil\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "strings/encoding.py"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "base64_demo",
+    "command": [
+      "C:\\Users\\Daniil\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "strings/base64_demo.py"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "unicode_demo",
+    "command": [
+      "C:\\Users\\Daniil\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "strings/unicode_demo.py"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "generator-shell",
+    "command": [
+      "cmd.exe",
+      "/d",
+      "/c",
+      ".build\\generator.exe > regex\\VPD_Lab3.txt"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "regex",
+    "command": [
+      "C:\\Users\\Daniil\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\python\\python.exe",
+      "regex/regex.py"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "uri-demo",
+    "command": [
+      "C:/Users/Daniil/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin\\node.EXE",
+      "web/uri_demo.js"
+    ],
+    "returncode": 0
+  },
+  {
+    "name": "validation-tests",
+    "command": [
+      "C:/Users/Daniil/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin\\node.EXE",
+      "tests/validation.test.js"
+    ],
+    "returncode": 0
+  }
+]

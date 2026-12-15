@@ -1,0 +1,33 @@
+TEXT: Hello
+UTF-8    : 48 65 6c 6c 6f | bytes: 5
+UTF-32 LE: 48 00 00 00 65 00 00 00 6c 00 00 00 6c 00 00 00 6f 00 00 00 | bytes: 20
+UTF-32 BE: 00 00 00 48 00 00 00 65 00 00 00 6c 00 00 00 6c 00 00 00 6f | bytes: 20
+
+TEXT: Привет
+UTF-8    : d0 9f d1 80 d0 b8 d0 b2 d0 b5 d1 82 | bytes: 12
+UTF-32 LE: 1f 04 00 00 40 04 00 00 38 04 00 00 32 04 00 00 35 04 00 00 42 04 00 00 | bytes: 24
+UTF-32 BE: 00 00 04 1f 00 00 04 40 00 00 04 38 00 00 04 32 00 00 04 35 00 00 04 42 | bytes: 24
+
+TEXT: ёж
+UTF-8    : d1 91 d0 b6 | bytes: 4
+UTF-32 LE: 51 04 00 00 36 04 00 00 | bytes: 8
+UTF-32 BE: 00 00 04 51 00 00 04 36 | bytes: 8
+
+TEXT: 大学
+UTF-8    : e5 a4 a7 e5 ad a6 | bytes: 6
+UTF-32 LE: 27 59 00 00 66 5b 00 00 | bytes: 8
+UTF-32 BE: 00 00 59 27 00 00 5b 66 | bytes: 8
+
+TEXT: 😀
+UTF-8    : f0 9f 98 80 | bytes: 4
+UTF-32 LE: 00 f6 01 00 | bytes: 4
+UTF-32 BE: 00 01 f6 00 | bytes: 4
+
+Generic UTF-32: ff fe 00 00 27 59 00 00 66 5b 00 00
+BOM: ff fe 00 00 order: little-endian
+0xB8 as cp1251: ё
+0xB8 as UTF-8: UnicodeDecodeError: 'utf-8' codec can't decode byte 0xb8 in position 0: invalid start byte
+ё cp1251 b8
+ё utf-8 d1 91
+ё utf-32-le 51 04 00 00
+Combining example: 'ё' code points: 2 UTF-8 bytes: 4

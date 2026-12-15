@@ -1,0 +1,20 @@
+TEXT: Hello | Hello
+strlen=5 sizeof(array)=6
+bytes: 48 65 6C 6C 6F
+
+TEXT: Russian | Привет
+strlen=12 sizeof(array)=13
+bytes: D0 9F D1 80 D0 B8 D0 B2 D0 B5 D1 82
+
+TEXT: yo | ёж
+strlen=4 sizeof(array)=5
+bytes: D1 91 D0 B6
+
+TEXT: Chinese | 大学
+strlen=6 sizeof(array)=7
+bytes: E5 A4 A7 E5 AD A6
+
+TEXT: emoji U+1F600 | 😀
+strlen=4 sizeof(array)=5
+bytes: F0 9F 98 80
+

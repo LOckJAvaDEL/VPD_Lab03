@@ -1,0 +1,5 @@
+М3О-304БВ-26 first three code points: U+041C U+0033 U+041E
+M3O-304БВ-26 first three code points: U+004D U+0033 U+004F
+Equal: False
+Python Unicode identifiers: 304 7
+Technical validity does not replace a team's naming convention.

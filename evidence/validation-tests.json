@@ -1,0 +1,201 @@
+{
+  "passed": 49,
+  "cases": [
+    {
+      "name": "Cyrillic group accepted",
+      "passed": true
+    },
+    {
+      "name": "Invalid group \"M3O-304БВ-26\"",
+      "passed": true
+    },
+    {
+      "name": "Invalid group \"М3O-304БВ-26\"",
+      "passed": true
+    },
+    {
+      "name": "Invalid group \"М3О-30БВ-26\"",
+      "passed": true
+    },
+    {
+      "name": "Invalid group \"М3О-304БВ-26\\n\"",
+      "passed": true
+    },
+    {
+      "name": "Invalid group \"М3О-٣٠٤БВ-26\"",
+      "passed": true
+    },
+    {
+      "name": "Phone accepted",
+      "passed": true
+    },
+    {
+      "name": "Invalid phone \"89991234567\"",
+      "passed": true
+    },
+    {
+      "name": "Invalid phone \"+7(999)123-45-67\"",
+      "passed": true
+    },
+    {
+      "name": "Invalid phone \"+7 (999) 123-45-67\\n\"",
+      "passed": true
+    },
+    {
+      "name": "Email accepted",
+      "passed": true
+    },
+    {
+      "name": "Invalid email \"a@@example.org\"",
+      "passed": true
+    },
+    {
+      "name": "Invalid email \"a b@example.org\"",
+      "passed": true
+    },
+    {
+      "name": "Invalid email \"a@example\"",
+      "passed": true
+    },
+    {
+      "name": "Invalid email \"a@example.org\\n\"",
+      "passed": true
+    },
+    {
+      "name": "Real date 2024-02-29",
+      "passed": true
+    },
+    {
+      "name": "Real date 2000-02-29",
+      "passed": true
+    },
+    {
+      "name": "Real date 2026-12-15",
+      "passed": true
+    },
+    {
+      "name": "Real date 0001-01-01",
+      "passed": true
+    },
+    {
+      "name": "Real date 0099-12-31",
+      "passed": true
+    },
+    {
+      "name": "Impossible or malformed date \"2026-02-31\"",
+      "passed": true
+    },
+    {
+      "name": "Impossible or malformed date \"2026-02-29\"",
+      "passed": true
+    },
+    {
+      "name": "Impossible or malformed date \"1900-02-29\"",
+      "passed": true
+    },
+    {
+      "name": "Impossible or malformed date \"2026-04-31\"",
+      "passed": true
+    },
+    {
+      "name": "Impossible or malformed date \"2026-13-01\"",
+      "passed": true
+    },
+    {
+      "name": "Impossible or malformed date \"2026-00-10\"",
+      "passed": true
+    },
+    {
+      "name": "Impossible or malformed date \"2026-01-00\"",
+      "passed": true
+    },
+    {
+      "name": "Impossible or malformed date \"2026-1-01\"",
+      "passed": true
+    },
+    {
+      "name": "Impossible or malformed date \"0000-01-01\"",
+      "passed": true
+    },
+    {
+      "name": "Impossible or malformed date \"2026-01-01\\n\"",
+      "passed": true
+    },
+    {
+      "name": "Regex alone admits impossible date",
+      "passed": true
+    },
+    {
+      "name": "HTTP URI https://example.org:8443/api/v1/student-profile?id=304&group=%D0%9C3%D0%9E-304%D0%91%D0%92-26#results",
+      "passed": true
+    },
+    {
+      "name": "HTTP URI http://example.org",
+      "passed": true
+    },
+    {
+      "name": "HTTP URI https://[::1]:8443/path",
+      "passed": true
+    },
+    {
+      "name": "HTTP URI https://example.org/путь",
+      "passed": true
+    },
+    {
+      "name": "Invalid or out-of-scope URI \"example.org\"",
+      "passed": true
+    },
+    {
+      "name": "Invalid or out-of-scope URI \"javascript:alert(1)\"",
+      "passed": true
+    },
+    {
+      "name": "Invalid or out-of-scope URI \"mailto:a@example.org\"",
+      "passed": true
+    },
+    {
+      "name": "Invalid or out-of-scope URI \"https://example.org:70000\"",
+      "passed": true
+    },
+    {
+      "name": "Invalid or out-of-scope URI \"https://example.org/a b\"",
+      "passed": true
+    },
+    {
+      "name": "Invalid or out-of-scope URI \"https://\"",
+      "passed": true
+    },
+    {
+      "name": "Invalid or out-of-scope URI \"\"",
+      "passed": true
+    },
+    {
+      "name": "URI parser agreement for sample",
+      "passed": true
+    },
+    {
+      "name": "Regex is narrower than URL for IPv6",
+      "passed": true
+    },
+    {
+      "name": "Group percent-encoding roundtrip",
+      "passed": true
+    },
+    {
+      "name": "Query decoding",
+      "passed": true
+    },
+    {
+      "name": "Whole valid form",
+      "passed": true
+    },
+    {
+      "name": "Empty form marks six fields",
+      "passed": true
+    },
+    {
+      "name": "HTML-looking name rejected",
+      "passed": true
+    }
+  ]
+}

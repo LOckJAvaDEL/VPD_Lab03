@@ -1,0 +1,10 @@
+{
+  "os": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.14",
+  "compiler": "gcc.EXE (MinGW-W64 x86_64-ucrt-posix-seh, built by Brecht Sanders, r3) 16.2.0",
+  "target": "x86_64-w64-mingw32",
+  "node": "v24.22.1",
+  "source_encoding": "UTF-8",
+  "execution_encoding": "UTF-8",
+  "wchar_t_bytes": 2
+}

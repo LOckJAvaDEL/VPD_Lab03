@@ -1,0 +1,5 @@
+sizeof(wchar_t)=2
+Hello: sizeof(array)=12 wcslen=5
+Russian: sizeof(array)=14 wcslen=6
+U+1F600: sizeof(array)=6 wcslen=2
+wcslen counts wchar_t elements before NUL, not visible graphemes.

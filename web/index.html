@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ЛР3 · Проверка строк</title><link rel="stylesheet" href="style.css"><script defer src="validation.js"></script></head>
+<body><main><header><span class="eyebrow">ВПД · Лабораторная № 3</span><h1>Проверка строк</h1><p>Учебная форма: проверка формата, календарной даты и HTTP(S)-адреса.</p></header>
+<div class="layout"><section class="card"><h2>Данные студента</h2>
+<button id="fill-example" type="button" class="secondary">Заполнить пример</button>
+<form id="student-form" novalidate>
+<label for="fullName">ФИО</label><input id="fullName" name="fullName" type="text" autocomplete="name" aria-describedby="error-fullName" required><small id="error-fullName" class="error"></small>
+<label for="group">Учебный номер группы</label><input id="group" name="group" placeholder="М3О-304БВ-26" aria-describedby="hint-group error-group" required><small id="hint-group">Кириллические М и О. Это формат из задания.</small><small id="error-group" class="error"></small>
+<label for="phone">Телефон</label><input id="phone" name="phone" type="tel" placeholder="+7 (999) 123-45-67" aria-describedby="error-phone" required><small id="error-phone" class="error"></small>
+<label for="email">E-mail</label><input id="email" name="email" type="email" placeholder="student10@example.org" aria-describedby="error-email" required><small id="error-email" class="error"></small>
+<label for="date">Дата</label><input id="date" name="date" type="text" inputmode="numeric" placeholder="YYYY-MM-DD" aria-describedby="hint-date error-date" required><small id="hint-date">Проверяется и запись, и существование даты.</small><small id="error-date" class="error"></small>
+<label for="uri">URI</label><input id="uri" name="uri" type="text" placeholder="https://example.org/path" aria-describedby="error-uri" required><small id="error-uri" class="error"></small>
+<button type="submit">Проверить поля</button><p id="result" role="status" aria-live="polite"></p>
+</form><p class="note">Правило e-mail упрощённое. Оно проверяет учебный формат, но не существование почтового ящика. Проверка выполняется локально.</p></section>
+<aside><section class="card"><h2>Из чего состоит URI</h2><p>Компоненты выделяет встроенный URL-парсер. Учебная регулярка поддерживает более узкий набор адресов.</p><div id="uri-result"></div></section>
+<section class="card"><h2>Percent-encoding</h2><p>Исходная строка: <strong>М3О-304БВ-26</strong></p><code id="encoded-group"></code><p>После декодирования:</p><code id="decoded-group"></code></section>
+<section class="card"><h2>Что попробовать</h2><ul><li>Заменить М/О на латинские M/O.</li><li>Ввести дату 2026-02-31.</li><li>Убрать @ из e-mail.</li><li>Ввести URI с портом 70000.</li></ul></section></aside></div>
+<footer>Коржов Даниил Кириллович · группа 103 · номер 10</footer></main></body></html>

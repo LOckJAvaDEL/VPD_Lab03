@@ -1,0 +1,9 @@
+{
+  "files.encoding": "utf8",
+  "terminal.integrated.defaultProfile.windows": "Git Bash",
+  "terminal.integrated.env.windows": {
+    "PATH": "${workspaceFolder}/../../work/tools/gcc/mingw64/bin;${env:USERPROFILE}/.cache/codex-runtimes/codex-primary-runtime/dependencies/python;${env:USERPROFILE}/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/bin;${env:PATH}",
+    "PYTHONIOENCODING": "utf-8",
+    "PYTHONUTF8": "1"
+  }
+}

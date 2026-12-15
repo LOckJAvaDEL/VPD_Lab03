@@ -1,0 +1,14 @@
+Text: 大学
+UTF-8 bytes: e5 a4 a7 e5 ad a6
+Base64: 5aSn5a2m
+Decoded bytes: e5 a4 a7 e5 ad a6
+Decoded text: 大学
+Padding: b'' ->  length: 0
+Padding: b'A' -> QQ== length: 4
+Padding: b'AB' -> QUI= length: 4
+Padding: b'ABC' -> QUJD length: 4
+Padding: b'ABCD' -> QUJDRA== length: 8
+Padding: b'ABCDE' -> QUJDREU= length: 8
+Ordinary Base64: +//vAQI=
+URL-safe Base64: -__vAQI=
+Base64 is a reversible byte-to-text representation, not encryption.

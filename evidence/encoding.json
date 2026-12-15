@@ -1,0 +1,70 @@
+{
+  "samples": [
+    {
+      "text": "Hello",
+      "code_points": 5,
+      "utf8_bytes": 5,
+      "c_array_bytes": 6,
+      "utf8_hex": "48 65 6c 6c 6f",
+      "utf32le_bytes": 20,
+      "utf32le_hex": "48 00 00 00 65 00 00 00 6c 00 00 00 6c 00 00 00 6f 00 00 00",
+      "utf32be_bytes": 20,
+      "utf32be_hex": "00 00 00 48 00 00 00 65 00 00 00 6c 00 00 00 6c 00 00 00 6f"
+    },
+    {
+      "text": "Привет",
+      "code_points": 6,
+      "utf8_bytes": 12,
+      "c_array_bytes": 13,
+      "utf8_hex": "d0 9f d1 80 d0 b8 d0 b2 d0 b5 d1 82",
+      "utf32le_bytes": 24,
+      "utf32le_hex": "1f 04 00 00 40 04 00 00 38 04 00 00 32 04 00 00 35 04 00 00 42 04 00 00",
+      "utf32be_bytes": 24,
+      "utf32be_hex": "00 00 04 1f 00 00 04 40 00 00 04 38 00 00 04 32 00 00 04 35 00 00 04 42"
+    },
+    {
+      "text": "ёж",
+      "code_points": 2,
+      "utf8_bytes": 4,
+      "c_array_bytes": 5,
+      "utf8_hex": "d1 91 d0 b6",
+      "utf32le_bytes": 8,
+      "utf32le_hex": "51 04 00 00 36 04 00 00",
+      "utf32be_bytes": 8,
+      "utf32be_hex": "00 00 04 51 00 00 04 36"
+    },
+    {
+      "text": "大学",
+      "code_points": 2,
+      "utf8_bytes": 6,
+      "c_array_bytes": 7,
+      "utf8_hex": "e5 a4 a7 e5 ad a6",
+      "utf32le_bytes": 8,
+      "utf32le_hex": "27 59 00 00 66 5b 00 00",
+      "utf32be_bytes": 8,
+      "utf32be_hex": "00 00 59 27 00 00 5b 66"
+    },
+    {
+      "text": "😀",
+      "code_points": 1,
+      "utf8_bytes": 4,
+      "c_array_bytes": 5,
+      "utf8_hex": "f0 9f 98 80",
+      "utf32le_bytes": 4,
+      "utf32le_hex": "00 f6 01 00",
+      "utf32be_bytes": 4,
+      "utf32be_hex": "00 01 f6 00"
+    }
+  ],
+  "utf32": {
+    "hex": "ff fe 00 00 27 59 00 00 66 5b 00 00",
+    "bom": "ff fe 00 00",
+    "order": "little-endian"
+  },
+  "byte_b8_error": "'utf-8' codec can't decode byte 0xb8 in position 0: invalid start byte",
+  "yo": {
+    "cp1251": "b8",
+    "utf-8": "d1 91",
+    "utf-32-le": "51 04 00 00"
+  }
+}

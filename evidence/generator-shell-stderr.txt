@@ -1,0 +1,5 @@
+Student: Daniil Korzhov Kirillovich
+Seed: 10
+Random digits: 100000
+Control: 68971101051051083275111114122104111118327510511410510810811111810599104
+Control length: 71

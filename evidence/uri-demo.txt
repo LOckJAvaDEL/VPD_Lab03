@@ -1,0 +1,69 @@
+{
+  "sample": "https://example.org:8443/api/v1/student-profile?id=304&group=%D0%9C3%D0%9E-304%D0%91%D0%92-26#results",
+  "regex": {
+    "protocol": "https:",
+    "hostname": "example.org",
+    "port": "8443",
+    "pathname": "/api/v1/student-profile",
+    "search": "?id=304&group=%D0%9C3%D0%9E-304%D0%91%D0%92-26",
+    "hash": "#results"
+  },
+  "url": {
+    "protocol": "https:",
+    "hostname": "example.org",
+    "port": "8443",
+    "pathname": "/api/v1/student-profile",
+    "search": "?id=304&group=%D0%9C3%D0%9E-304%D0%91%D0%92-26",
+    "hash": "#results"
+  },
+  "query": {
+    "id": "304",
+    "group": "М3О-304БВ-26"
+  },
+  "percent": {
+    "original": "М3О-304БВ-26",
+    "encoded": "%D0%9C3%D0%9E-304%D0%91%D0%92-26",
+    "decoded": "М3О-304БВ-26"
+  },
+  "limits": {
+    "ipv6": "https://[::1]:8443/path",
+    "regex": null,
+    "url": {
+      "protocol": "https:",
+      "hostname": "[::1]",
+      "port": "8443",
+      "pathname": "/path",
+      "search": "",
+      "hash": ""
+    }
+  },
+  "naming": [
+    [
+      "LK_employee",
+      "employeeAccount",
+      "camelCase; английский термин без русской аббревиатуры"
+    ],
+    [
+      "user_kabinet",
+      "userAccount",
+      "единый английский язык и camelCase"
+    ],
+    [
+      "Student_name",
+      "studentName",
+      "camelCase для переменной"
+    ],
+    [
+      "lichnyKabinetEmployee",
+      "employeeAccount",
+      "понятный английский термин вместо транслита"
+    ],
+    [
+      "/api/LK_employee/get-Dannye?user_Nomer=304",
+      "/api/employee-accounts?userId=304",
+      "kebab-case для ресурса, camelCase для параметров"
+    ]
+  ],
+  "originalNamingURI": "https://server.example/LK_employee/get-Dannye?user_Nomer=304",
+  "normalizedURI": "https://server.example/employee-accounts?userId=304"
+}
